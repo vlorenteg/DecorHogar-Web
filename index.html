@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DecorHogar | Reformas y decoración</title>
+  <meta name="description" content="Empresa de reformas y decoración en Sevilla. Presupuestos sin compromiso." />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <header class="header">
+    <div class="container header-container">
+      <div class="logo">
+        <img src="images/logo.jpg" alt="Logo DecorHogar" />
+        <div>
+          <h1>DecorHogar</h1>
+          <p>Reformas y decoración</p>
+        </div>
+      </div>
+
+      <nav class="nav">
+        <a href="#inicio">Inicio</a>
+        <a href="#servicios">Servicios</a>
+        <a href="#trabajos">Trabajos</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="container hero-content">
+        <div class="hero-text">
+          <span class="badge">Reformas en Sevilla</span>
+          <h2>Reformas integrales con acabados profesionales</h2>
+          <p>
+            En DecorHogar ayudamos a transformar viviendas y espacios
+            con soluciones de reforma, decoración y mejora del hogar.
+          </p>
+          <div class="hero-buttons">
+            <a href="#contacto" class="btn btn-primary">Pedir presupuesto</a>
+            <a href="#trabajos" class="btn btn-secondary">Ver trabajos</a>
+          </div>
+        </div>
+
+        <div class="hero-image">
+          <img src="images/hero.jpg" alt="Trabajo de reforma DecorHogar" />
+        </div>
+      </div>
+    </section>
+
+    <section class="services" id="servicios">
+      <div class="container">
+        <div class="section-title">
+          <p>Servicios</p>
+          <h3>Qué hacemos</h3>
+        </div>
+
+        <div class="cards">
+          <article class="card">
+            <h4>Reformas integrales</h4>
+            <p>Reformas completas de viviendas, locales y espacios interiores.</p>
+          </article>
+
+          <article class="card">
+            <h4>Cocinas y baños</h4>
+            <p>Renovación de cocinas y baños con materiales y acabados de calidad.</p>
+          </article>
+
+          <article class="card">
+            <h4>Pintura y acabados</h4>
+            <p>Pintura, suelos, alicatados y detalles finales para cada proyecto.</p>
+          </article>
+
+          <article class="card">
+            <h4>Decoración y mejora del hogar</h4>
+            <p>Soluciones prácticas y estéticas para mejorar el confort y la imagen del espacio.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="about">
+      <div class="container about-content">
+        <div>
+          <div class="section-title">
+            <p>Sobre nosotros</p>
+            <h3>Experiencia y compromiso</h3>
+          </div>
+          <p>
+            DecorHogar es una empresa orientada a reformas, decoración y mejora
+            de viviendas. Nuestro objetivo es ofrecer soluciones adaptadas a cada cliente,
+            cuidando tanto la funcionalidad como la estética.
+          </p>
+          <p>
+            Trabajamos de forma cercana, con atención al detalle y presupuestos claros.
+          </p>
+        </div>
+
+        <div class="about-box">
+          <ul>
+            <li>Presupuestos sin compromiso</li>
+            <li>Atención personalizada</li>
+            <li>Soluciones adaptadas al cliente</li>
+            <li>Acabados profesionales</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="projects" id="trabajos">
+      <div class="container">
+        <div class="section-title">
+          <p>Proyectos</p>
+          <h3>Trabajos realizados</h3>
+        </div>
+
+        <div class="gallery">
+          <img src="images/trabajo1.jpeg" alt="Proyecto de reforma 1" />
+          <img src="images/trabajo2.jpeg" alt="Proyecto de reforma 2" />
+          <img src="images/trabajo3.jpeg" alt="Proyecto de reforma 3" />
+          <img src="images/trabajo4.jpeg" alt="Proyecto de reforma 4" />
+          <img src="images/trabajo5.jpeg" alt="Proyecto de reforma 5" />
+          <img src="images/trabajo6.jpeg" alt="Proyecto de reforma 6" />
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contacto">
+      <div class="container contact-content">
+        <div>
+          <div class="section-title">
+            <p>Contacto</p>
+            <h3>Solicita tu presupuesto</h3>
+          </div>
+          <p>Cuéntanos qué necesitas y te responderemos lo antes posible.</p>
+          <ul class="contact-list">
+            <li>📍 Sevilla</li>
+            <li>📞 662 65 60 01</li>
+            <li>✉️ decorhogar.sa@gmail.com</li>
+          </ul>
+        </div>
+
+        <form class="contact-form">
+          <input type="text" name="name" placeholder="Nombre" required />
+          <input type="tel" name="phone" placeholder="Teléfono" required />
+          <input type="email" name="email" placeholder="Correo electrónico" required />
+
+          <select name="service" required>
+            <option value="">Selecciona un servicio</option>
+            <option value="Reformas integrales">Reformas integrales</option>
+            <option value="Cocinas y baños">Cocinas y baños</option>
+            <option value="Pintura y acabados">Pintura y acabados</option>
+            <option value="Decoración y mejora del hogar">Decoración y mejora del hogar</option>
+          </select>
+
+          <textarea name="message" placeholder="Cuéntanos tu proyecto" required></textarea>
+
+          <button type="submit" class="btn btn-primary">Enviar solicitud</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© DecorHogar - Recreación moderna de un proyecto real para portfolio.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
